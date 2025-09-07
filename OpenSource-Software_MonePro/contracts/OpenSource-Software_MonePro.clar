@@ -412,7 +412,6 @@
     false
   )
 )
-
 ;; Check if milestone is completed
 (define-read-only (is-milestone-completed (project-id uint) (milestone-id uint))
   (match (map-get? project-milestones { project-id: project-id, milestone-id: milestone-id })

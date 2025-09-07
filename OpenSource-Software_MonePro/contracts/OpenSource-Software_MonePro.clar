@@ -264,7 +264,6 @@
     (ok true)
   )
 )
-
 ;; Update project status (activate/deactivate)
 (define-public (update-project-status (project-id uint) (is-active bool))
   (let ((project (unwrap! (map-get? projects { project-id: project-id }) ERR_PROJECT_NOT_FOUND)))

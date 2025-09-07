@@ -319,7 +319,6 @@
 )
 
 ;; Read-only Functions
-
 ;; Get project details
 (define-read-only (get-project (project-id uint))
   (map-get? projects { project-id: project-id })

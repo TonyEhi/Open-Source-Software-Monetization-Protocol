@@ -190,7 +190,6 @@
     (ok project-amount)
   )
 )
-
 ;; Create a milestone for a project
 (define-public (create-milestone 
   (project-id uint)

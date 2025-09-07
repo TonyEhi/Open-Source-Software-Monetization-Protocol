@@ -392,7 +392,6 @@
     false
   )
 )
-
 ;; Get project statistics
 (define-read-only (get-project-stats (project-id uint))
   (match (map-get? projects { project-id: project-id })

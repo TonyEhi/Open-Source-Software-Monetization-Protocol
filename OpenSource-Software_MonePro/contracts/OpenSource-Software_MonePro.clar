@@ -309,7 +309,6 @@
     (ok amount)
   )
 )
-
 ;; Emergency pause all contributions (only contract owner)
 (define-public (emergency-pause)
   (begin

@@ -145,7 +145,6 @@
     (ok project-id)
   )
 )
-
 ;; Make a contribution to a project
 (define-public (contribute-to-project (project-id uint) (amount uint))
   (let (

@@ -217,7 +217,6 @@
     (ok true)
   )
 )
-
 ;; Update milestone progress
 (define-public (update-milestone-progress 
   (project-id uint)

@@ -277,7 +277,6 @@
     (ok true)
   )
 )
-
 ;; Update benefit tier status
 (define-public (update-benefit-tier-status 
   (project-id uint) 

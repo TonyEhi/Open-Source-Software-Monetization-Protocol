@@ -296,7 +296,6 @@
     (ok true)
   )
 )
-
 ;; Withdraw protocol fees (only contract owner)
 (define-public (withdraw-protocol-fees (amount uint))
   (begin

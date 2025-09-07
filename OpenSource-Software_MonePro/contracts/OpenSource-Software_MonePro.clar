@@ -239,7 +239,6 @@
     (ok true)
   )
 )
-
 ;; Add benefit tier for a project
 (define-public (add-benefit-tier
   (project-id uint)
